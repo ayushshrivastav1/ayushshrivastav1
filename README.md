@@ -14,7 +14,7 @@
 <table>
 <tr>
 <td width="34%" align="center" valign="middle">
-  <img src="assets/coder-animation.gif" width="220" alt="Animated cartoon developer coding at a laptop" />
+  <img src="assets/coder-animation.svg" width="220" alt="Animated cartoon developer coding at a laptop" />
 </td>
 <td width="66%" valign="middle">
 

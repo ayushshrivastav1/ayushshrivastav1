@@ -11,28 +11,21 @@
 
 </div>
 
-<table>
-<tr>
-<td width="34%" align="center" valign="middle">
-  <img src="assets/coder-animation.svg" width="220" alt="Animated cartoon developer coding at a laptop" />
-</td>
-<td width="66%" valign="middle">
+<div align="center">
 
 **Building, learning and exploring technology.**
 
-- 🎓 B.Tech CSE student | Expected 2028
-- 🤖 Interested in AI/ML and software development
-- 🌱 Learning DSA and open-source contribution
-- 🚀 Working towards GSoC 2027
+🎓 B.Tech CSE student | Expected 2028  
+🤖 Interested in AI/ML and software development  
+🌱 Learning DSA and open-source contribution  
+🚀 Working towards GSoC 2027
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ayushshrivastav1)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ayushshrivastav1)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ayushshrivastav1&label=Profile%20Views&color=0e75b6&style=flat)
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 

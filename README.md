@@ -1,117 +1,111 @@
-<!--
-  Ayush Shrivastav | GitHub Profile README
-  Keep this profile factual and update achievements as they evolve.
--->
+<!-- Profile README for Ayush Shrivastav -->
 
 <div align="center">
 
-# Hi, I'm Ayush Shrivastav 👋
+# Hey, I'm Ayush Shrivastav 👋
 
-### Computer Science Undergraduate | AI/ML & Software Development
+### Computer Science Undergraduate · Software Engineering · Exploring AI
 
-</div>
+I build software, learn by shipping projects, and enjoy solving practical problems.
 
-<div align="center">
-
-**Building, learning and exploring technology.**
-
-🎓 B.Tech CSE student | Expected 2028  
-🤖 Interested in AI/ML and software development  
-🌱 Learning DSA and open-source contribution  
-🚀 Working towards GSoC 2027
-
+[![GitHub](https://img.shields.io/badge/GitHub-ayushshrivastav1-181717?style=for-the-badge&logo=github)](https://github.com/ayushshrivastav1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ayushshrivastav1)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ayushshrivastav1)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/realayushji)
 
-![Profile Views](https://komarev.com/ghpvc/?username=ayushshrivastav1&label=Profile%20Views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=ayushshrivastav1&label=Profile%20views&color=0e75b6&style=flat)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-- 🎓 B.Tech in Computer Science & Engineering, expected 2028.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and intelligent software systems.
-- 🛠️ Enjoy building with Python, C/C++, web technologies and APIs.
-- 🌱 Currently strengthening my foundations in DSA, system design and open-source development.
-- 🌍 Working towards contributing to open source and preparing for **Google Summer of Code 2027**.
-- 💡 I value learning by building, experimenting and solving real-world problems.
+- 🎓 B.Tech in Computer Science & Engineering at IIST Indore; expected graduation in 2028.
+- 💻 Interested in software engineering, backend development, and building useful developer-focused tools.
+- 🤖 Exploring LLM applications, agentic workflows, and the foundations of AI/ML.
+- 🧠 Strengthening problem-solving and DSA fundamentals with C++ and Java.
+- 🌱 Preparing to make meaningful contributions to open source and work towards **Google Summer of Code 2027**.
+- 🛠️ I learn best by building, testing, and improving real projects.
 
-## 🧰 Tech Stack
+## Tech I Work With
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**AI / Data**
+**Backend & Web**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Development & Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI, Data & Tools**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## 🚀 Featured Projects
-
-### [Praman](https://github.com/ayushshrivastav1/Praman)
-A control plane for agent-initiated payments. It uses human-authorized mandates, a deterministic policy engine and an auditable ledger to keep payment decisions bounded and explainable.
+## Selected Projects
 
 ### [DisputeSentinel AI](https://github.com/ayushshrivastav1/Dispute-Sentine-lAI)
-An AI-assisted dispute-response system that structures evidence and uses deterministic policy checks to decide when a case can proceed automatically or needs human review.
+An agentic dispute-response prototype for payment merchants. It structures dispute evidence with AI and separates that analysis from a deterministic policy gate, with human review for uncertain cases.
+
+**Focus:** Python · FastAPI · LangGraph · React · TypeScript
 
 ### [VisionKiosk](https://github.com/ayushshrivastav1/Vision-Kisok)
-A bilingual, touch-friendly civic utility kiosk concept with an interactive service flow, designed for accessible public-service interactions.
+A bilingual civic-services kiosk prototype designed around touch-friendly interactions. Includes demo flows for utility services, bill-payment screens, and complaint registration.
 
-### [PhonePe UI Clone](https://github.com/ayushshrivastav1/PhonePe)
-A mobile UI clone project focused on recreating a familiar digital-payments interface as a learning exercise.
+**Focus:** React · TypeScript · Vite · Tailwind CSS
 
-### More Projects
-Explore my [repositories](https://github.com/ayushshrivastav1?tab=repositories) for more experiments and builds.
+### [AI Interview Helper](https://github.com/ayushshrivastav1/AI-Interview-Helper)
+An early-stage backend project exploring the building blocks of an interview-preparation application.
 
-## 🏆 Highlights
+**Focus:** Node.js · Express · MongoDB
 
-- **HackerRank Orchestrate — December 2026:** Finished **2,689th out of 4,448 participants**, with a score of **50.1/100**, in the AI agent challenge.
-- Built a Python-based workflow to analyze marketing requests, evaluate campaign performance and make budget-allocation decisions under defined constraints.
-- Continuing to work towards meaningful open-source contributions and GSoC 2027.
+> These are prototypes and learning projects; their repositories contain the current implementation and limitations.
 
-## 📊 GitHub Activity
+## Current Focus
+
+- Improving DSA and problem-solving consistency.
+- Learning backend engineering and writing maintainable APIs.
+- Understanding LLMs, tool calling, and agentic application patterns.
+- Exploring open-source projects and preparing for GSoC 2027.
+- Building projects that solve specific problems instead of adding another generic demo.
+
+## GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayushshrivastav1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushshrivastav1&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ayushshrivastav1&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushshrivastav1&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ayushshrivastav1&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=ayushshrivastav1&theme=tokyonight&hide_border=true)
 
 </div>
 
-## 🤝 Let's Connect
+## Let's Connect
 
-I'm always interested in learning from developers, collaborating on meaningful projects and exploring open-source opportunities.
+I'm happy to connect with developers, learn from other builders, discuss ideas, and collaborate on meaningful open-source work.
 
-- 💼 LinkedIn: [ayushshrivastav1](https://linkedin.com/in/ayushshrivastav1)
-- 💻 GitHub: [@ayushshrivastav1](https://github.com/ayushshrivastav1)
+- **LinkedIn:** [ayushshrivastav1](https://linkedin.com/in/ayushshrivastav1)
+- **X:** [@realayushji](https://x.com/realayushji)
+- **GitHub:** [@ayushshrivastav1](https://github.com/ayushshrivastav1)
 
 ---
 
 <div align="center">
 
-**Build. Learn. Contribute. Grow.**
+**Build · Learn · Contribute · Repeat**
 
-*Thanks for visiting my profile!*
+Thanks for stopping by!
 
 </div>
